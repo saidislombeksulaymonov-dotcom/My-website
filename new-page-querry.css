@@ -1,4 +1,4 @@
-@media(max-width:1440px){
+
     .header .nav{
     margin: 0 auto;
     max-width: 1440px;
@@ -1971,7 +1971,7 @@
     text-decoration: none;
     list-style-type: none;
 }
-}
+
 @media(max-width:1330px){
     .header .nav{
     margin: 0 auto;
